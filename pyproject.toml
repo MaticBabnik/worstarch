@@ -1,0 +1,13 @@
+[project]
+name = "worst"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "cocotb>=2.1.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["sim/cocotb"]
+python_files = ["test_*.py"]
+addopts = "-s"
