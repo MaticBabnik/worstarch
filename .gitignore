@@ -29,3 +29,11 @@ build
 # node/bun
 isa/dist
 isa/node_modules
+
+# vivado
+.Xil/
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+usage_statistics_webtalk.*
+clockInfo.txt
