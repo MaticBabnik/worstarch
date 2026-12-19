@@ -10,3 +10,5 @@ doesn't do much for now.. Will be a 5 stage risc-like CPU one day...
 - impl
 - vivado
 - gdsii?
+
+![chud branch predictor bottom text](doc/branchpredictor.webp)
