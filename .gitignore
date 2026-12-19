@@ -25,3 +25,7 @@ venv.bak/
 
 # verilator
 build
+
+# node/bun
+isa/dist
+isa/node_modules
